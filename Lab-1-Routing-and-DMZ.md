@@ -11,3 +11,5 @@ How to configure a network with a wire connection? Take a look at [these](https:
 When working with VyOS make sure that when you enter `configure` mode you `commit`, `save` and `exit`
 
 To remove dhcp from a ethernet connection in VyOS: `configure` `delete interface ethernet eth0 address dhcp` `commit` `save`
+
+To set a ip address in VyOS: `set interface ethernet eth0 address "enter ip here along with netmask*"` *10.0.17.116/24
