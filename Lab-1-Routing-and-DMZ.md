@@ -16,7 +16,7 @@ To set a ip address in VyOS: `set interface ethernet eth0 address "enter ip here
 
 Change ethernet name in VyOS: `set interfaces ethernet eth0 description SEC350-WAN` `commit` `save`
 
-## Make sure you change the eth each time you change ethernet ports
+**# Make sure you change the eth each time you change ethernet ports**
 
 Remove a ip address from a ethernet port:
 
