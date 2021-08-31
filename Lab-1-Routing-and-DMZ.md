@@ -23,3 +23,11 @@ Remove a ip address from a ethernet port:
 1. `edit interface ethernet "eth you want to access"`
 
 2. `delete address "ip you want to delete/netmask"` `commit` `save`
+
+Setting up the default gateway and DNS server to firewall "sec350-gateway firewall 10.0.17.2"
+
+1. `set protocols static route 0.0.0.0/0 net-hop "your firewall" (ex. 10.0.17.2)`
+
+2. **use tab completion `set system name`
+
+3.**use tab completion `set system name-server "your firewall" (ex. 10.0.17.2)` `commit` `save`
