@@ -28,6 +28,6 @@ Setting up the default gateway and DNS server to firewall "sec350-gateway firewa
 
 1. `set protocols static route 0.0.0.0/0 net-hop "your firewall" (ex. 10.0.17.2)`
 
-2. **use tab completion `set system name`
+2. use tab completion `set system name`
 
-3.**use tab completion `set system name-server "your firewall" (ex. 10.0.17.2)` `commit` `save`
+3. use tab completion `set system name-server "your firewall" (ex. 10.0.17.2)` `commit` `save`
