@@ -9,7 +9,8 @@ How to set a hostname? `hostnamectl set-hostname rw01-ethan` Reboot after you ar
 
 How to configure a network with a wire connection? Take a look at [these](https://help.ubuntu.com/stable/ubuntu-help/net-manual.html.en) steps and it will help set up basic network connections
 
-
+## fw01
+CentOS
 
 When working with VyOS make sure that when you enter `configure` you end each command with `commit`, `save` and once you are done with configure `exit`
 
