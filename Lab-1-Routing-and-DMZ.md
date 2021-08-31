@@ -14,4 +14,12 @@ To remove dhcp from a ethernet connection in VyOS: `configure` `delete interface
 
 To set a ip address in VyOS: `set interface ethernet eth0 address "enter ip here along with netmask*"` *ex. 10.0.17.116/24 `commit` `save`
 
-chance ethernet name in VyOS: `set interfaces ethernet eth0 description SEC350-WAN` `commit` `save`
+Change ethernet name in VyOS: `set interfaces ethernet eth0 description SEC350-WAN` `commit` `save`
+
+Remove a ip address from a ethernet port:
+
+1. `edit interface ethernet "eth you want to access"`
+
+2. `delete address "ip you want to delete/netmask"`
+
+3. `commit` `save`
