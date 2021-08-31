@@ -7,3 +7,6 @@ How to mod a user? `usermod -aG sudo _name_`
 How to set a hostname? `hostnamectl set-hostname rw01-ethan` Reboot after you are finished setting the hostname
 
 How to configure a network with a wire connection? Take a look at [these](https://help.ubuntu.com/stable/ubuntu-help/net-manual.html.en) steps and it will help set up basic network connections
+
+When working with VyOS make sure that when you enter configure mode (`configure`) you `Commit`, `Save` and `Exit`
+
