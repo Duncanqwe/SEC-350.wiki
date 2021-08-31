@@ -35,3 +35,5 @@ Setting up the default gateway and DNS server to firewall "sec350-gateway firewa
 2. use tab completion `set system name`
 
 3. use tab completion `set system name-server "your firewall" (ex. 10.0.17.2)` `commit` `save`
+
+## web01
