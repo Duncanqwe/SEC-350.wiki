@@ -8,8 +8,10 @@ How to set a hostname? `hostnamectl set-hostname rw01-ethan` Reboot after you ar
 
 How to configure a network with a wire connection? Take a look at [these](https://help.ubuntu.com/stable/ubuntu-help/net-manual.html.en) steps and it will help set up basic network connections
 
-When working with VyOS make sure that when you enter `configure` mode you `commit`, `save` and `exit`
+When working with VyOS make sure that when you enter `configure` you end each command with `commit`, `save` and once you are done with configure `exit`
 
 To remove dhcp from a ethernet connection in VyOS: `configure` `delete interface ethernet eth0 address dhcp` `commit` `save`
 
-To set a ip address in VyOS: `set interface ethernet eth0 address "enter ip here along with netmask*"` *ex. 10.0.17.116/24
+To set a ip address in VyOS: `set interface ethernet eth0 address "enter ip here along with netmask*"` *ex. 10.0.17.116/24 `commit` `save`
+
+chance ethernet name in VyOS: `set interfaces ethernet eth0 description SEC350-WAN` `commit` `save`
