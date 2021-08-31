@@ -20,6 +20,4 @@ Remove a ip address from a ethernet port:
 
 1. `edit interface ethernet "eth you want to access"`
 
-2. `delete address "ip you want to delete/netmask"`
-
-3. `commit` `save`
+2. `delete address "ip you want to delete/netmask"` `commit` `save`
