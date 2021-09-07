@@ -41,3 +41,7 @@ CentOS
 
 Set hostname under `nmtui`
 
+Add a user `useradd "name"`
+
+make user part of sudo group `usermod -aG wheel "username"`
+
