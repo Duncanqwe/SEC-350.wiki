@@ -43,6 +43,8 @@ Set hostname under `nmtui`
 
 Add a user `useradd "name"`
 
+Add a password `passwd "name"`
+
 make user part of sudo group `usermod -aG wheel "username"`
 
 To remove something from nat source rule 10:
