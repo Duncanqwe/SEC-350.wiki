@@ -3,7 +3,7 @@ Section 01:
 
    a. SSH: 10.0.17.3
 
-          i. Web: http://10.0.17.3/sec350/
+         i. Web: http://10.0.17.3/sec350/
 
 External:
  
