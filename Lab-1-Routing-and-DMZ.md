@@ -54,4 +54,4 @@ Make sure to check your DNS and Gateway
 
 Use [this](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7) to set up httpd
 
-Addding ports to a firewall: `sudo firewall-cmd --permanent --add-port=5000/tcp.`
+Addding ports to a firewall: `sudo firewall-cmd --zone=public --permanent --add-port=5000/tcp.`
