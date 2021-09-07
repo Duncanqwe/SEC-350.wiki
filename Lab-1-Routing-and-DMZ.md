@@ -45,3 +45,13 @@ Add a user `useradd "name"`
 
 make user part of sudo group `usermod -aG wheel "username"`
 
+To remove something from nat source rule 10:
+
+`edit nat source rule 10`
+`delete "what you want to delete (ex. source address 172.16.50.0/29)"
+
+Make sure to check your DNS and Gateway
+
+Use [this](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7) to set up httpd
+
+Addding ports to a firewall: `sudo firewall-cmd --permanent --add-port=5000/tcp.`
