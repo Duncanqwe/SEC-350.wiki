@@ -1,8 +1,6 @@
 Section 01:
-
-Internal (default ports):
-
-SSH: 10.0.17.3
+1. Internal (default ports): item 1
+  1. SSH: 10.0.17.3 item 1a
 
 Web: http://10.0.17.3/sec350/
 
