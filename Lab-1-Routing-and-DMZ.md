@@ -63,3 +63,9 @@ Addding ports to a firewall: `sudo firewall-cmd --zone=public --permanent --add-
 check to see if rsyslog is listening appropriately the set ports `sudo netstat -tupan  | grep "port"`
 
 To make the logger listen to something make a file under `nano /etc/rsyslog.d/"filename" (ex. sec350.conf)`
+
+To restart rsyslog `systemctl restart rsyslog`
+
+Test message on rsyslog `logger -t test "message"`
+
+To look at the messages `sudo tail /etc/rsyslog/messages`
