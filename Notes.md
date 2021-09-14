@@ -34,3 +34,13 @@ Formatting is important for logs
 
 ### Take 1 credit ELK class in October
 
+Its a good idea to not keep your log server and web server in the same environment 
+
+Flat Network: 
+
+Pros: All hosts can services can talk to each other, Workstation to Workstation, Server to Server, SSH anywhere
+
+Cons: Attacks can easily move in the network, attacks aren't visible if they don't traverse a network appliance (firewall, router)
+
+How to separate management traffic:
+
