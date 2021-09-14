@@ -32,4 +32,5 @@ Log Management:
 
 Formatting is important for logs
 
-Take 1 credit ELK class in October
+### Take 1 credit ELK class in October
+
