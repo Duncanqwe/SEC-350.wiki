@@ -74,3 +74,11 @@ LAN - MGMT
 
 MGMT - LAN
 
+DMZ from WAN
+
+
+Allow tcp/80 from WAN to web01
+
+start your first substantive rule at 10 and increment by 10
+
+rule 1 reserved for either allow all or just established
