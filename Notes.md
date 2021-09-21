@@ -86,3 +86,27 @@ rule 1 reserved for either allow all or just established
 Allow existing and allowed connections from WAN to return through the firewall
 
 Later we will need to allow things such as NTP and software updates though
+
+vyOS firewall major steps:
+
+Step 1: Create the zones - one per interface: 
+
+`set zone-policy zone WAN interface eth0`
+
+Step 2: Create the firewalls:
+
+One in each directions between each zone: `set firewall name WAN-to-DMZ default action drop`
+
+So, if two interfaces/zone = 2 firewalls
+
+Three interfaces/zones = 6 firewalls
+
+Step 3: Assign the firewalls to the zones:
+
+`set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ
+
+Step 4: Create the rules in the firewalls:
+
+`set firewall name DMZ-to-WAN rule X...`
+
+Start all firewall exercises with a default drop and log and only open up those ports and protocols that are required for operation
