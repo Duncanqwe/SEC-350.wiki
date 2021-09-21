@@ -42,5 +42,35 @@ Pros: All hosts can services can talk to each other, Workstation to Workstation,
 
 Cons: Attacks can easily move in the network, attacks aren't visible if they don't traverse a network appliance (firewall, router)
 
-How to separate management traffic:
+Limit what goes into the management network
+
+allow all traffic from LAN to wan to access internet, but only allow certain inbound traffic to LAN
+
+Zones:
+
+vyOS and others are firewall vendors have a implemented zone based firewalls
+
+Traffic from zone A - B gets its own FW definition
+
+Traffic from zone B - A also gets its own FW difinition
+
+fw01:
+
+WAN - DMZ
+
+DMZ - WAN
+
+DMZ - LAN
+
+LAN - DMZ
+
+LAN - WAN
+
+WAN - LAN
+
+FW-mgmt:
+
+LAN - MGMT
+
+MGMT - LAN
 
