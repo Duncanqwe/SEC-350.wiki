@@ -10,7 +10,7 @@ Process for generation, transmission, storage, analysis and disposal
 
 Longer retention for better security and accountability
 
-Logging Infrastrcutre: 
+### Logging Infrastructure: 
 
 * What is the anticipated volume of logs and how will that grow over the years
 * What is the impact of this volume to the network
@@ -21,7 +21,7 @@ Logging Infrastrcutre:
 * Who will analyze the logs and what tools will they have at their disposal
 * Cost, Schedule and Functionality (A 24/7 SOC is expensive)
 
-Log Management:
+### Log Management:
 
 * Are all sources producing logs and are they making it from source to storage
 * Is the rotation scheme work
@@ -36,7 +36,7 @@ Formatting is important for logs
 
 Its a good idea to not keep your log server and web server in the same environment 
 
-Flat Network: 
+### Flat Network: 
 
 Pros: All hosts can services can talk to each other, Workstation to Workstation, Server to Server, SSH anywhere
 
@@ -46,7 +46,7 @@ Limit what goes into the management network
 
 allow all traffic from LAN to wan to access internet, but only allow certain inbound traffic to LAN
 
-Zones:
+### Zones:
 
 vyOS and others are firewall vendors have a implemented zone based firewalls
 
@@ -74,8 +74,8 @@ LAN - MGMT
 
 MGMT - LAN
 
-DMZ from WAN
 
+### DMZ from WAN
 
 Allow tcp/80 from WAN to web01
 
