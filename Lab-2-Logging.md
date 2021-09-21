@@ -10,3 +10,7 @@ Section 01:
    a. SSH (port = 2222): 192.168.4.31
 
        i. Web: http://192.168.4.31:8080/sec350/
+
+### Log01
+
+Use wget to copy from a web server if you have the address
