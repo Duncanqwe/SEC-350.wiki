@@ -82,3 +82,7 @@ Allow tcp/80 from WAN to web01
 start your first substantive rule at 10 and increment by 10
 
 rule 1 reserved for either allow all or just established
+
+Allow existing and allowed connections from WAN to return through the firewall
+
+Later we will need to allow things such as NTP and software updates though
