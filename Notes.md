@@ -127,3 +127,19 @@ Application base:
 
 1. Anonymizer: TOR, i2P BurpSuit, etc
 
+Load Balance(er|ing): distribute traffic load, round robin, least connections, least bandwidth, connection source | Reverse Proxies can also be a solution
+
+### Security & Logging
+
+Used to filter unwanted traffic:
+
+Domains: uvm.edu
+
+Files: exe, zip, javascript, etc
+
+User: who can browse the internet
+
+Durations: how long
+
+### Transparent Proxy: invisible to the end user, inspects them
+
