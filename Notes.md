@@ -110,3 +110,20 @@ Step 4: Create the rules in the firewalls:
 `set firewall name DMZ-to-WAN rule X...`
 
 Start all firewall exercises with a default drop and log and only open up those ports and protocols that are required for operation
+
+### Proxy server
+
+Acts as a middle man for all traffic
+
+It gives you control, SSL inspection, you can inspect all traffic, load balancing, simplifies your fire wall rules
+
+Network based:
+
+1. Forward proxy
+
+2. Reverse proxy
+
+Application base:
+
+1. Anonymizer: TOR, i2P BurpSuit, etc
+
