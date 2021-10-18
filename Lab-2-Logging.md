@@ -14,3 +14,9 @@ Section 01:
 ### Log01
 
 Use wget to copy from a web server if you have the address
+
+When you set up Splunk, agree to the terms then do a normal start then start
+
+When launching Splunk on rw01 for the URL use the IP address instead of the hostname
+
+http://IPAddress:8000
