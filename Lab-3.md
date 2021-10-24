@@ -15,5 +15,7 @@ To make NAT Rules (Change number *10*)
 3. set nat source rule 10 outbound-interface eth0
 4. set nat source rule 10 source address 172.16.50.0/29
 5. set nat source rule 10 translation address masquerade
-6. commit
-7. save
+6. set service dns forwarding listen-address 172.16.50.2
+7. set service dns forwarding allow-from 172.16.50.0/29
+8. commit
+9. save
