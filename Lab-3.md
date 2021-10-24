@@ -8,3 +8,12 @@ Changing hostname:
 
 Search > About > rename pc
 
+To make NAT Rules (Change number *10*)
+
+1. configure
+2. set nat source rule 10 description “NAT FROM DMZ to WAN”
+3. set nat source rule 10 outbound-interface eth0
+4. set nat source rule 10 source address 172.16.50.0/29
+5. set nat source rule 10 translation address masquerade
+6. commit
+7. save
