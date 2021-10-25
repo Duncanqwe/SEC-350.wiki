@@ -21,3 +21,9 @@ When making NATs make sure the dns points to the ethernet's IP address
 7. set service dns forwarding allow-from 172.16.50.0/29 or 200.0/28
 8. commit
 9. save
+
+If dns isnt working on a static ip try:
+
+`ipconfig /flushdns`
+
+`ipconfig /registerdns`
