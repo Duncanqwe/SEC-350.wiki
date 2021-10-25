@@ -10,6 +10,8 @@ Search > About > rename pc
 
 To make NAT Rules (Change number *10*)
 
+When making NATs make sure the dns points to the ethernet's IP address
+
 1. configure
 2. set nat source rule 10 description “NAT FROM DMZ to WAN”
 3. set nat source rule 10 outbound-interface eth0
