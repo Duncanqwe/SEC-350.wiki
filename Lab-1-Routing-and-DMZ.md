@@ -16,6 +16,10 @@ CentOS
 
 When working with VyOS make sure that when you enter `configure` you end each command with `commit`, `save` and once you are done with configure `exit`
 
+To set a host name: `configure` `set system host-name fw01-ethan`
+
+To change the ethernet description: `set interfaces ethernet eth0 description SEC350-WAN`
+
 To remove dhcp from a ethernet connection in VyOS: `configure` `delete interface ethernet eth0 address dhcp` `commit` `save`
 
 To set a ip address in VyOS: `set interface ethernet eth0 address "enter ip here along with netmask*"` *ex. 10.0.17.116/24 `commit` `save`
