@@ -66,6 +66,8 @@ Addding ports to a firewall: `sudo firewall-cmd --zone=public --permanent --add-
 
 ## log01
 
+https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-7
+
 check to see if rsyslog is listening appropriately the set ports `sudo netstat -tupan  | grep "port"`
 
 To make the logger listen to something make a file under `nano /etc/rsyslog.d/"filename" (ex. sec350.conf)`
