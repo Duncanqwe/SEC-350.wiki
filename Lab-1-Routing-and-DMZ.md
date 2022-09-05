@@ -11,6 +11,8 @@ How to set a hostname? `hostnamectl set-hostname rw01-ethan` Reboot after you ar
 
 How to configure a network with a wire connection? Take a look at [these](https://help.ubuntu.com/stable/ubuntu-help/net-manual.html.en) steps and it will help set up basic network connections
 
+How to remove a known ssh address: [Remove](https://www.techrepublic.com/article/how-to-remove-or-update-a-single-entry-from-the-ssh-known-hosts-file/)
+
 ## fw01
 CentOS
 
