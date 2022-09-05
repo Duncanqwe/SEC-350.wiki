@@ -1,4 +1,4 @@
-### configure DMZ to WAN
+##  configure DMZ to WAN
 * `set nat source rule 10 description "NAT FROM DMZ to WAN"`
 * `set nat source rule 10 outbound-interface eth0`
 * `set nat source rule 10 source address 172.16.50.0/29`
@@ -9,6 +9,21 @@
 ### configure DNS forwarding
 * `set service dns forwarding listen-address 172.16.50.2`
 * `set service dns forwarding allow-from 172.16.50.0/29`
+* `set service dns forwarding system`
+* `commit`
+* `save`
+
+## configure LAN to WAN
+* `set nat source rule 20 description "NAT FROM DMZ to WAN"`
+* `set nat source rule 20 outbound-interface eth0`
+* `set nat source rule 20 source address 172.16.150.0/24`
+* `set nat source rule 20 translation address masquerade`
+* `commit`
+* `save`
+
+### configure DNS forwarding
+* `set service dns forwarding listen-address 172.16.150.2`
+* `set service dns forwarding allow-from 172.16.150.0/24`
 * `set service dns forwarding system`
 * `commit`
 * `save`
