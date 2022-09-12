@@ -1,25 +1,24 @@
-Section 01:
-1. Internal (default ports):
+## mgmt01
+* mgmt01 should be placed on your LAN
 
-   a. SSH: 10.0.17.3
+## log01
+* Custom rsyslog
+`module(load="imudp")
+input(type="imudp" port="514" ruleset="RemoteDevice")
+template(name="DynFile" type="string"
+	string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
+)
+ruleset(name="RemoteDevice"){
+	action(type="omfile" dynaFile="DynFile")
+}`
 
-       i. Web: http://10.0.17.3/sec350/
+* Cat the config file to make sure everything is in correctly in the correct section
+* Make sure to restart rsyslog
+*ls -lR --Color /var/log/remote-syslog/
 
-1. External:
+## web01
+* `nano /etc/rsyslog.d/sec350.conf` `authpriv.* @172.16.50.5`
 
-   a. SSH (port = 2222): 192.168.4.31
-
-       i. Web: http://192.168.4.31:8080/sec350/
-
-### Log01
-
-Use wget to copy from a web server if you have the address
-
-When you set up Splunk, agree to the terms then do a normal start then start
-
-Make sure to note your username and password because you need it to log into the GUI
-
-When launching Splunk on rw01 for the URL use the IP address instead of the hostname
-
-http://IPAddress:8000
-
+## fw01
+* Add fw01 to rsyslog
+* (on fw01) `set system syslog host 172.16.50.5 facility authpriv level info`
