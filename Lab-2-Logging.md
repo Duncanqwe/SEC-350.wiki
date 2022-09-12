@@ -32,3 +32,5 @@ ruleset(name="RemoteDevice"){
 >* 514/udp
 >* 55000/tcp
 >* 443/tcp
+
+* MAKE SURE TO RELOAD YOUR FIREWALL `sudo firewall-cmd --reload` `sudo firewall-cmd --list-all`
