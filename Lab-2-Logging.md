@@ -34,3 +34,8 @@ ruleset(name="RemoteDevice"){
 >* 443/tcp
 
 * MAKE SURE TO RELOAD YOUR FIREWALL `sudo firewall-cmd --reload` `sudo firewall-cmd --list-all`
+
+* To start a wazuh agent
+>* `sudo systemctl daemon-reload`
+>* `sudo systemctl enable wazuh-agent`
+>* `sudo systemctl start wazuh-agent`
