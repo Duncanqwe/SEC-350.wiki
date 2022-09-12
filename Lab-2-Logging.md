@@ -22,3 +22,13 @@ ruleset(name="RemoteDevice"){
 ## fw01
 * Add fw01 to rsyslog
 * (on fw01) `set system syslog host 172.16.50.5 facility authpriv level info`
+
+## Wazuh Setup
+* Install `curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a`
+* Firewall ports that wazuh opens
+>* 1515/tcp
+>* 1514/tcp
+>* 514/tcp
+>* 514/udp
+>* 55000/tcp
+>* 443/tcp
