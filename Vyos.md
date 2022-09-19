@@ -37,3 +37,11 @@
 >1. `set protocols rip network 172.16.50.0/29`
 2. `set protocols rip interface eth0`
 >2. `set protocols rip network '172.16.200.0/28'`
+
+##  configure MGMT to WAN
+* `set nat source rule 20 description "NAT FROM MGMT to WAN"`
+* `set nat source rule 20 outbound-interface eth0`
+* `set nat source rule 20 source address 172.16.200.0/28`
+* `set nat source rule 20 translation address masquerade`
+* `commit`
+* `save`
