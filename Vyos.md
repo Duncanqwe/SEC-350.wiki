@@ -32,4 +32,8 @@
 * `set system login user [username] authentication plaintext-password [password]`
 
 
-
+## Set up Rip on (1) FW and (2) MGMT-FW
+1. `set protocols rip interface eth2`
+>2. `set protocols rip network 172.16.50.0/29`
+2. `set protocols rip interface eth0`
+>3. `set protocols rip network '172.16.200.0/28'`
