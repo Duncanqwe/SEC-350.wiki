@@ -59,3 +59,9 @@
 * `set service dns forwarding system`
 * `commit`
 * `save`
+
+## configure LAN to MGMT
+* set nat source rule 40 description "NAT FROM LAN to MGMT"
+* set nat source rule 40 outbound-interface eth2
+* set nat source rule 40 source address 172.16.200.0/28
+* set nat source rule 40 translation address masquerade
