@@ -27,3 +27,7 @@ If dns isnt working on a static ip try:
 `ipconfig /flushdns`
 
 `ipconfig /registerdns`
+
+## Lost Wazuh Password
+* `tar -xvf wazuh-install-files.tar`
+* `cat wazuh-install-files/wazuh-password.txt`
