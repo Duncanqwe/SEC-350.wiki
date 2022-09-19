@@ -45,3 +45,17 @@
 * `set nat source rule 20 translation address masquerade`
 * `commit`
 * `save`
+
+## Make sure to set up DNS on both firewalls after rip
+###FW01
+* `set service dns forwarding listen-address 172.16.200.2`
+* `set service dns forwarding allow-from 172.16.200.0/28`
+* `commit`
+* `save`
+
+###MGMT-FW
+* `set service dns forwarding listen-address 172.16.200.2`
+* `set service dns forwarding allow-from 172.16.200.0/28`
+* `set service dns forwarding system`
+* `commit`
+* `save`
