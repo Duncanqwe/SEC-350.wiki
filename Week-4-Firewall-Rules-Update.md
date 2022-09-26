@@ -14,6 +14,9 @@
 * set firewall name DMZ-to-LAN rule 15 destination address '172.16.200.10'
 * set firewall name DMZ-to-LAN rule 15 destination port '1514'
 * set firewall name DMZ-to-LAN rule 15 protocol 'tcp'
+
+***
+
 ## DMZ-to-WAN
 * set firewall name DMZ-to-WAN default-action 'drop'
 * set firewall name DMZ-to-WAN enable-default-log
@@ -154,5 +157,7 @@
 * set service ssh listen-address '0.0.0.0'
 * set system host-name 'fw-mgmt-ethan'
 * set system name-server '172.16.150.2'
+***
+
 * ## Zones
 * set zone-policy zone LAN from MGMT firewall name 'MGMT-to-LAN'
