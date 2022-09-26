@@ -1,0 +1,1 @@
+How to [enable pings](https://www.interserver.net/tips/kb/enable-and-disable-icmp-ping-in-windows-10-firewall/) on windows 10: `netsh advFirewall Firewall add rule name="OSRadar Rule PING IPv4" protocol=icmpv4:8,any dir=in action=allow`
