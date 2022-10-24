@@ -3,3 +3,4 @@ How to [enable pings](https://www.interserver.net/tips/kb/enable-and-disable-icm
 * Make sure to set the protocol before port or else it will not work
 * If you get the zone/zone policy command is invalid ask for new FW AND MGMT-FW
 * Triple check that when you copy commands that they are 100% correct
+* [This](https://github.com/Duncanqwe/SEC-350/wiki/Week-4-Firewall-Rules-Update) is your master link for all things firewall setup for exam
