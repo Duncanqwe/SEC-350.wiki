@@ -3,7 +3,7 @@ Ubuntu
 
 How to change password: `passwd`
 
-How to add a user? `sudo useradd _name_`
+How to add a user? `sudo adduser _name_`
 
 How to mod a user? `usermod -aG sudo _name_`
 
