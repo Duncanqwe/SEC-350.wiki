@@ -53,20 +53,14 @@
 * set interfaces ethernet eth1 address '172.16.200.2/28'
 * set interfaces ethernet eth1 description 'SEC350-MGMT'
 * set protocols rip interface eth0
+* set protocols rip interface eth2
+* set protocols rip network '172.16.50.0/29'
 * set protocols rip network '172.16.200.0/28'
 * set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
 * set service dns forwarding allow-from '172.16.200.0/28'
 * set service dns forwarding listen-address '172.16.200.2'
 * set service dns forwarding system
 * set service ssh listen-address '0.0.0.0'
-* set system conntrack modules ftp
-* set system conntrack modules h323
-* set system conntrack modules nfs
-* set system conntrack modules pptp
-* set system conntrack modules sip
-* set system conntrack modules sqlnet
-* set system conntrack modules tftp
 * set system host-name 'fw-mgmt-ethan'
-* set system login user vyos authentication encrypted-password '$rtMamVmO1Ef0Xdaj2mHmTwtdbrVQ2QrtH59rfbVljQY8AppPWh0SRlIWpia6OYcNJr2/9XYxJXoe65Or4.eI1Eca17sBJurXZVWI/'
-* set system login user vyos authentication plaintext-password ''
 * set system name-server '172.16.150.2'
+
