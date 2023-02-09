@@ -1,3 +1,15 @@
+### Groups tab in management
+### Basic Wazuh agent for Centos07
+1. Redhat/CentoS
+2. CentOS 6 or higher (Note, it will work on rocky 8)
+3. x86_64
+4. 172.16.200.10
+5. linux
+6. Run this command on your web01 server
+7. Start the Wazuh agent on web01
+
+
+
 ## Lost Wazuh Password
 * `tar -xvf wazuh-install-files.tar`
 * `cat wazuh-install-files/wazuh-password.txt`
