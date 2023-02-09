@@ -12,6 +12,11 @@
 6. Run this command on your web01 server
 7. Start the Wazuh agent on web01
 
+* Start an agent and check status
+> * systemctl daemon-reload
+> * systemctl enable wazuh-agent
+> * systemctl start wazuh-agent
+> * systemctl status wazuh-agent
 
 
 ## Lost Wazuh Password
