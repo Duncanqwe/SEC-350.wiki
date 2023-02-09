@@ -1,5 +1,9 @@
-### Groups tab in management
-### Basic Wazuh agent for Centos07
+### Installation
+* curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
+
+### Basic setup
+* Groups tab in management
+* Basic Wazuh agent for Centos07
 1. Redhat/CentoS
 2. CentOS 6 or higher (Note, it will work on rocky 8)
 3. x86_64
