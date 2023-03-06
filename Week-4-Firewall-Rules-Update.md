@@ -71,7 +71,7 @@
 ***
 
 ## Interfaces
-* set interfaces ethernet eth0 address '10.0.17.113/24'
+* set interfaces ethernet eth0 address '10.0.17.114/24'
 * set interfaces ethernet eth0 description 'SEC350-WAN'
 
 * set interfaces ethernet eth1 address '172.16.50.2/29'
