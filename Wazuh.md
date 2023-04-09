@@ -18,6 +18,8 @@
 > * `systemctl start wazuh-agent`
 > * `systemctl status wazuh-agent`
 
+## Windows
+* When setting up a windows Wazuh server make sure to user 'net start Wazuhsvc' rather then 'NET START Wazuhsvc' since when its in caps it errors out
 
 ## Lost Wazuh Password
 * `tar -xvf wazuh-install-files.tar`
