@@ -9,6 +9,14 @@
 ### Installation
 * curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
 
+### Ports
+* 1514/TCP
+> * agent communication
+* 1515/TCP
+> * enrollment via agent configuration.
+* 55000/TCP
+> * enrollment via manager API
+
 ### Basic setup
 * Groups tab in management
 * Basic Wazuh agent for Centos07
