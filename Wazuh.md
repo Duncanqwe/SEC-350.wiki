@@ -1,3 +1,11 @@
+### Logs
+* Windows
+> * 64 Bit: `C:\Program Files (x86)\ossec-agent\ossec.log`
+> * 32 Bit: `C:\Program Files\ossec-agent\ossec.logs`
+* Linux
+> * `/var/ossec/logs/ossec.log`
+* Mac
+> * `/Library/Ossec/logs/ossec.log`
 ### Installation
 * curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
 
@@ -18,7 +26,7 @@
 > * `systemctl start wazuh-agent`
 > * `systemctl status wazuh-agent`
 
-## Windows
+### Windows
 * When setting up a windows Wazuh server make sure to user `net start WazuhSvc` rather then `NET START WazuhSvc` since when its in caps it errors out
 
 ## Lost Wazuh Password
