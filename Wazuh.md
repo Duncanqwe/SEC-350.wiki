@@ -6,8 +6,6 @@
 > * `/var/ossec/logs/ossec.log`
 * Mac
 > * `/Library/Ossec/logs/ossec.log`
-### Installation
-* curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
 
 ### Ports
 * 1514/TCP
@@ -17,6 +15,9 @@
 * 55000/TCP
 > * enrollment via manager API
 
+
+### Installation
+* curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a
 ### Basic setup
 * Groups tab in management
 * Basic Wazuh agent for Centos07
